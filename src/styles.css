@@ -1,1 +1,34 @@
-/* You can add global styles to this file, and also import other style files */
+
+:root {
+  /* Website backgrounds */
+  --primary-bg: #101C30;
+  --secondary-bg: #14243B;
+
+  /* Brand colours */
+  --primary-blue: #2878FF;
+  --accent-blue: #00B8FF;
+
+  /* Cards */
+  --card-bg: #1B304B;
+
+  /* Text */
+  --text-white: #FFFFFF;
+  --text-muted: #C0CAD9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px;
+}
+
+body {
+  background: var(--primary-bg);
+  color: var(--text-white);
+  font-family: 'DM Sans', sans-serif;
+}

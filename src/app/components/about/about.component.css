@@ -1,0 +1,131 @@
+
+/* ABOUT / WHAT WE DO SECTION */
+
+.about-section {
+  width: 100%;
+  padding: 110px 8%;
+  background: #080B14;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.about-heading {
+  max-width: 750px;
+  margin-bottom: 65px;
+}
+
+.section-label {
+  display: inline-block;
+  color: #00B8FF;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.about-heading h2 {
+  color: #FFFFFF;
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.about-heading h2 span {
+  display: block;
+  background: linear-gradient(90deg, #246BFD, #00B8FF);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-heading p {
+  color: #A5AEC1;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 680px;
+}
+
+/* SERVICE CARDS */
+
+.about-services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  position: relative;
+  padding: 35px;
+  background: linear-gradient(145deg, #111C32, #0B1425);
+  border: 1px solid rgba(36, 107, 253, 0.18);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  border-color: #246BFD;
+  box-shadow: 0 15px 40px rgba(36, 107, 253, 0.12);
+}
+
+/* CARD NUMBER */
+
+.service-number {
+  display: inline-block;
+  color: #00B8FF;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+/* CARD TITLE */
+
+.service-card h3 {
+  color: #FFFFFF;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* CARD DESCRIPTION */
+
+.service-card p {
+  color: #A5AEC1;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 75px 6%;
+  }
+
+  .about-heading {
+    margin-bottom: 40px;
+  }
+
+  .about-services {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .service-card {
+    padding: 28px;
+  }
+
+  .service-card h3 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,29 @@
+
+<nav class="navbar">
+  <div class="nav-container">
+
+    <!-- Logo -->
+    <a href="#home" class="logo">
+      <span class="logo-symbol">A</span>
+      <span>AxionElite Technologies</span>
+    </a>
+
+    <!-- Navigation -->
+    <ul class="nav-links" [class.active]="isMenuOpen">
+      <li><a href="#about" (click)="closeMenu()">What We Do</a></li>
+      <li><a href="#services" (click)="closeMenu()">Services</a></li>
+      <li><a href="#contact" (click)="closeMenu()" class="contact-btn">Contact Us <span>↗</span></a></li>
+    </ul>
+
+    <!-- Mobile Menu -->
+    <button class="menu-toggle"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="isMenuOpen"
+      aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</nav>

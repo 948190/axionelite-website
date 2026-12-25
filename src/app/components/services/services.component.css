@@ -1,0 +1,149 @@
+
+.services-section {
+  width: 100%;
+  padding: 110px 8%;
+  background: #0B1220;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+
+.services-heading {
+  max-width: 750px;
+  margin-bottom: 65px;
+}
+
+.section-label {
+  display: inline-block;
+  color: #00B8FF;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.services-heading h2 {
+  color: #FFFFFF;
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.services-heading h2 span {
+  display: block;
+  background: linear-gradient(90deg, #246BFD, #00B8FF);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.services-heading p {
+  color: #A5AEC1;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 680px;
+}
+
+/* Services Grid */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-card {
+  padding: 35px;
+  background: linear-gradient(145deg, #111C32, #0B1425);
+  border: 1px solid rgba(36, 107, 253, 0.18);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: #00B8FF;
+  box-shadow: 0 15px 40px rgba(0, 184, 255, 0.12);
+}
+
+/* Service Number */
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00B8FF;
+  background: rgba(36, 107, 253, 0.15);
+  border: 1px solid rgba(0, 184, 255, 0.25);
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+/* Card Content */
+
+.service-card h3 {
+  color: #FFFFFF;
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #A5AEC1;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+/* Explore Link */
+
+.service-card a {
+  color: #00B8FF;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.service-card a span {
+  margin-left: 6px;
+  transition: margin 0.3s ease;
+}
+
+.service-card a:hover span {
+  margin-left: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services-section {
+    padding: 75px 6%;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .service-card {
+    padding: 28px;
+  }
+}

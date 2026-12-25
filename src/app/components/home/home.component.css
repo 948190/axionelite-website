@@ -1,0 +1,145 @@
+
+/* HOME HERO SECTION */
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #080b14 0%, #0c1933 100%);
+  display: flex;
+  align-items: center;
+  padding: 80px 8%;
+}
+
+/* MAIN CONTAINER */
+.hero-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT CONTENT */
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-content h1 {
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+  background: linear-gradient(90deg, #246bfd, #00b8ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #a5aec1;
+  margin-bottom: 35px;
+  max-width: 550px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.hero-buttons a {
+  padding: 14px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #246bfd, #00b8ff);
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 25px rgba(36, 107, 253, 0.4);
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  color: #ffffff;
+  border: 1px solid #246bfd;
+  background: transparent;
+}
+
+.btn-secondary:hover {
+  background: #246bfd;
+  transform: translateY(-3px);
+}
+
+/* RIGHT ARTWORK */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-visual img {
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: screen;
+  filter: drop-shadow(0 0 25px rgba(0, 184, 255, 0.2));
+  animation: float 5s ease-in-out infinite;
+}
+/* FLOATING ANIMATION */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 6%;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin: 0 auto;
+  }
+
+  .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-visual img {
+    max-width: 400px;
+  }
+}
